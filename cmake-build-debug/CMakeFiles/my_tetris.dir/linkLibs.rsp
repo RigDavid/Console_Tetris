@@ -1,0 +1,1 @@
+ "C:/Users/Johanna Rigmanyi/Downloads/Console-Tetris-main (1)/Console-Tetris-main/pdcurses.a" -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 
